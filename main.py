@@ -1,12 +1,12 @@
-"""A dog reviews its owner the way a diner reviews a restaurant.
+"""A dog leaves a Yelp-style review of living with its owner.
 
-The review is pinned to one household habit: midnight fish, reheated
-until the smoke alarm objects, followed by an apology to the alarm
-itself. The complaint is specific, but so is the reason the dog stays:
-the hallway light, left on every night for a dog who never asked.
-The lease metaphor keeps the Yelp shape without turning the dog into
-a person doing an impression; it is an animal weighing warmth, smell,
-and light, and renewing on the evidence.
+The complaint is pinned to one exact household habit: 14 phone
+alarms, all slept through, while the owner sprawls diagonally across
+the dog's side of the bed. The reason for staying is just as specific
+and just as canine: the same man who cannot hear an alarm wakes at
+once when the dog sighs. That contrast carries the verdict -- flawed
+management, nightly renewal -- without reaching for the stock jokes
+about food, walks, or squirrels.
 """
 
 import os
@@ -15,9 +15,9 @@ import os
 def review():
     """Return the dog's one-line review of living with its owner."""
     return (
-        "★★★★☆ He reheats fish at midnight, then apologizes to the "
-        "smoke alarm like it pays rent. Docked one star, but he leaves "
-        "the hallway light on for me, so I renew nightly."
+        "★★★★☆ He sets 14 alarms, sleeps through every one "
+        "diagonally across my side of the bed, yet wakes the second "
+        "I sigh—terrible management, but I renew nightly."
     )
 
 
